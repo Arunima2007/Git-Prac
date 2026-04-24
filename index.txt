@@ -2,5 +2,7 @@ Hello My name is Arunima
 Version-1:Hello
 Version-1:Hello
 Version-1:Bye
+<<<<<<< HEAD
 Version1:Aru
-Version-2:Bye
+Version-2:Hello
+
